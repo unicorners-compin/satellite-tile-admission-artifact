@@ -1,6 +1,6 @@
-# Decoupled In-Network Tile-Local BNN Semantic Scoring with Pluggable Multi-Backend Execution
+# In-Network Task-Aware Tile Admission for Satellite Image Delivery
 
-Reproducibility artifact for the manuscript *"Decoupled In-Network Tile-Local BNN Semantic Scoring with Pluggable Multi-Backend Execution"* (Guangcheng Qin, Zhiyuan Ren, Yuehan Li, Wenchi Cheng; *Electronics*, Manuscript ID `electronics-4768314`).
+Reproducibility artifact for the manuscript *"In-Network Task-Aware Tile Admission for Satellite Image Delivery"* (Guangcheng Qin, Zhiyuan Ren, Yuehan Li, Wenchi Cheng; *Electronics*, Manuscript ID `electronics-4768314`).
 
 ## What This Repository Contains
 
@@ -28,7 +28,7 @@ Reproducibility artifact for the manuscript *"Decoupled In-Network Tile-Local BN
 4. **Experiment Scripts, Starlink-Derived Trace & Verified Summary Tables (`scripts/`, `traces/`, `results/`)**
    - `results/stage1_network/`: Paired 8-backend regime matrices (`8–128 KiB` + 1 s queue), deadline-drop deltas, dwell sweeps (`127–8,009 ms`), out-of-range & scaled Starlink traces, observation noise/lag sweeps, and exact $\lambda$-Pareto crossovers.
    - `results/stage2_ml/`: Masked-YOLO offline and network-reversal summaries.
-   - `results/stage2_sen2fire_swir/`: Official Sen2Fire scene split lists (`train`/`val`/`test`), band preprocessing contract (`B12/B11/B4`, `DN/3000`), full-image, offline retention, and 64/128 KiB network replay summaries.
+   - `results/stage2_sen2fire_swir/`: Official Sen2Fire scene split lists (`train`/`val`/`test`), band preprocessing contract (`B12/B11/B4`, `DN/3000`), full-image, offline retention, and complete 72-trajectory (64 KiB, 128 KiB, and 1 s queue) network replay summaries.
    - `results/stage2_hardware/`: Measured x86-64 (Xeon 8455C, Xeon 6248R) and ARM64 DPU (two Marvell OCTEON TX2 boards) timings, bucket-vs-scan scaling, and clearly labeled analytical onboard projections.
 
 ## Quick Start (Build, Self-Test & Benchmark)
