@@ -1,0 +1,39 @@
+{
+  "publisher": "https://zenodo.org/records/10881058",
+  "publisher_band_order": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11",
+    "B12"
+  ],
+  "selected_indices": [
+    11,
+    10,
+    3
+  ],
+  "selected_bands": [
+    "B12",
+    "B11",
+    "B4"
+  ],
+  "official_loader_swir_indices": [
+    11,
+    7,
+    3
+  ],
+  "official_loader_swir_bands": [
+    "B12",
+    "B8",
+    "B4"
+  ],
+  "formula": "round(255*clip(DN/3000,0,1)); uint8; PIL bilinear 512->256",
+  "test_fitted": false
+}

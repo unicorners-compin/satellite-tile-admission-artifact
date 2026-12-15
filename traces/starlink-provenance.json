@@ -1,0 +1,22 @@
+{
+  "kind": "scaled, stitched measured throughput; not a continuous measured capacity trace or packet capture",
+  "source": "https://github.com/sys-uos/Starlink-on-the-Road",
+  "raw_url": "https://raw.githubusercontent.com/sys-uos/Starlink-on-the-Road/main/data/iperf.csv",
+  "raw_sha256": "0906c0dfcc3bc30fec0b9db05a1951404ce9c7cfbabb3a8f4108546e47026633",
+  "license": "CC BY-SA 4.0",
+  "citation": "Laniewski et al., Starlink on the Road, TMA 2024",
+  "selection": "first n 1-second samples of first server/IP/transport/priority configuration; inter-session gaps compressed",
+  "available_contiguous_seconds": 15,
+  "start": "2024-01-11 10:06:39",
+  "end": "2024-01-11 10:59:51",
+  "scale_factor": 0.005244626079258094,
+  "scaling": "clip(raw_mbps * factor, 0.15, 3.5); bisection factor for mean 1.2 Mbps",
+  "mean_mbps": 1.1999999999999995,
+  "min_mbps": 0.15,
+  "max_mbps": 2.1240683174734487,
+  "added_synthetic_dips": false,
+  "claim_of_periodic_handover_identification": false,
+  "compressed_gaps": 49,
+  "limitation": "Measured throughput is a service-rate proxy; absolute rates rescaled. No artificial 15-second dips. Mohan raw data hosted separately via mediaTUM/rsync.",
+  "mohan_source": "https://github.com/nitindermohan/multifaceted-starlink-performance"
+}

@@ -1,0 +1,21 @@
+Attribution and Share-Alike Notice for Starlink-Derived Trace
+
+The file `starlink-scaled-trace.csv` in this directory is derived from the
+public Starlink measurement dataset published by:
+
+  Laniewski, D.; et al. (2024). "A Road Trip with Starlink: Measurement and
+  Analysis of LEO Satellite Connectivity on the Move." Network Traffic
+  Measurement and Analysis Conference (TMA 2024).
+
+Upstream dataset license: Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/.
+
+Modifications made:
+  - 743 one-second download iperf throughput samples were stitched across
+    recorded sessions (compressing 49 inter-session gaps; longest uninterrupted
+    session is 15 s) and scaled to a 1.2 Mbps mean (range 0.15--2.124 Mbps) to
+    match the component-replay link scale.
+  - No synthetic handover dips were inserted.
+
+In accordance with CC BY-SA 4.0, this derived trace and any further derivatives
+are distributed under CC BY-SA 4.0.
