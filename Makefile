@@ -27,6 +27,7 @@ test: build/node_period_replay_selftest build/bench_bnn_and_bucket
 	./build/node_period_replay_selftest
 	./build/bench_bnn_and_bucket models/sen2fire-swir-bnn.bin 5000
 	./build/bench_bnn_and_bucket models/visible-staged22-bnn.bin 5000
+	./build/bench_bnn_and_bucket models/masked-paired-bnn.bin 5000
 	(cd models && sha256sum -c SHA256SUMS)
 
 bench: build/bench_bnn_and_bucket

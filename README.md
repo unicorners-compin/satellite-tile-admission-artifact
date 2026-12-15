@@ -7,7 +7,7 @@ Reproducibility artifact for the manuscript *"In-Network Task-Aware Tile Admissi
 1. **Compact 5 KB Tile-Local BNN Scorer (`src/tile_bnn_native.c`, `models/`)**
    - Unmodified 3,697-parameter binary convolutional scorer (`9 -> 16 -> 16` + mean/max pool + 32-feature linear head + 1,000-cutpoint training-CDF table), serialized to **5,096 B**.
    - Supports x86-64 (AVX-512 VPOPCNTDQ / POPCNT / portable SWAR) and ARM64 (native / portable SWAR).
-   - Includes both 5,096 B packed binaries (`models/sen2fire-swir-bnn.bin` trained on CC BY 4.0 Sen2Fire B12/B11/B4, and `models/visible-staged22-bnn.bin`) plus the Sen2Fire PyTorch checkpoint (`models/sen2fire-swir-bnn-best.pt`) and SHA-256 checksums (`models/SHA256SUMS`).
+   - Includes all three 5,096 B packed binaries (`models/sen2fire-swir-bnn.bin` trained on CC BY 4.0 Sen2Fire B12/B11/B4, `models/visible-staged22-bnn.bin`, and `models/masked-paired-bnn.bin` paired to Masked-YOLO) plus the Sen2Fire PyTorch checkpoint (`models/sen2fire-swir-bnn-best.pt`) and SHA-256 checksums (`models/SHA256SUMS`).
 
 2. **Pluggable Multi-Backend C Replay Engine (`src/node_period_replay.c`, `include/`)**
    - Shared single-tile score interface driving all 8 evaluated policies under identical byte caps and virtual service traces:
@@ -27,7 +27,7 @@ Reproducibility artifact for the manuscript *"In-Network Task-Aware Tile Admissi
 
 4. **Experiment Scripts, Starlink-Derived Trace & Verified Summary Tables (`scripts/`, `traces/`, `results/`)**
    - `results/stage1_network/`: Paired 8-backend regime matrices (`8–128 KiB` + 1 s queue), deadline-drop deltas, dwell sweeps (`127–8,009 ms`), out-of-range & scaled Starlink traces, observation noise/lag sweeps, and exact $\lambda$-Pareto crossovers.
-   - `results/stage2_ml/`: Masked-YOLO offline and network-reversal summaries.
+   - `results/stage2_ml/`: Masked-YOLO offline, paired-retraining (`masked-paired-*.csv`), and network summaries.
    - `results/stage2_sen2fire_swir/`: Official Sen2Fire scene split lists (`train`/`val`/`test`), band preprocessing contract (`B12/B11/B4`, `DN/3000`), full-image, offline retention, and complete 72-trajectory (64 KiB, 128 KiB, and 1 s queue) network replay summaries.
    - `results/stage2_hardware/`: Measured x86-64 (Xeon 8455C, Xeon 6248R) and ARM64 DPU (two Marvell OCTEON TX2 boards) timings, bucket-vs-scan scaling, and clearly labeled analytical onboard projections.
 
