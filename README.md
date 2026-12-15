@@ -1,6 +1,6 @@
 # Decoupled In-Network Tile-Local BNN Semantic Scoring with Pluggable Multi-Backend Execution
 
-Reproducibility artifact for the manuscript *"Decoupled In-Network Tile-Local BNN Semantic Scoring with Pluggable Multi-Backend Execution"* (Jie Ding, Zhiyuan Ren, Wenchi Cheng; submitted to *Electronics*).
+Reproducibility artifact for the manuscript *"Decoupled In-Network Tile-Local BNN Semantic Scoring with Pluggable Multi-Backend Execution"* (Guangcheng Qin, Zhiyuan Ren, Yuehan Li, Wenchi Cheng; *Electronics*, Manuscript ID `electronics-4768314`).
 
 ## What This Repository Contains
 
