@@ -1,0 +1,4 @@
+tile_size,tiles_per_img,frames_per_img,frags_per_tile,payload_bytes,frame_bytes,wire_kb_per_img,header_overhead_pct,bnn_params,pytorch_cpu_tile_us,pytorch_cpu_img_ms,native_tile_proxy_us,native_img_proxy_ms
+8,1024,1024,1,192,398,398.0,51.75879396984925,3697,179.1855,183.485952,4.0,4.096
+16,256,256,1,768,974,243.5,21.149897330595483,3697,251.3195,64.33779200000001,16.0,4.096
+32,64,192,3,3072,1230,230.625,16.7479674796748,3697,528.2565,33.808415999999994,64.0,4.096
